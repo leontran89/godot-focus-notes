@@ -3,9 +3,13 @@
 Capture a working keyboard path through a menu and hand it to a coding agent.
 One GDScript file. No account, network, Python, or paid runner needed to record.
 
+## Install
+
+Copy addons/focus_notes into your project under res://addons/. This is a Node script. No editor plugin activation is needed. MIT license for Focus Notes only.
+
 ## Record a route
 
-1. In a test copy, add a plain Node under the menu scene root, attach focus_notes.gd and save the scene as a .tscn. Run that scene in debug mode in its own window.
+1. In a test copy, add a plain Node under the menu scene root, attach res://addons/focus_notes/focus_notes.gd and save the scene as a .tscn. Run that scene in debug mode in its own window.
 2. Start with the usual initial button focused. Press F2 in the game to start. Tap an arrow, Enter, Tab, Space or Escape. Wait for each result in Output before the next tap. Do not use mouse input or type text.
 3. Press F4 to save. Copy the printed JSON file from user:// outside the project. F2 again cancels instead. Remove the helper node before shipping.
 
